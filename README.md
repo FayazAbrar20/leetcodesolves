@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0011-container-with-most-water) |
 | [0049-group-anagrams](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0049-group-anagrams) |
+| [0347-top-k-frequent-elements](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0912-sort-an-array) |
 ## Hash Table
 |  |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0347-top-k-frequent-elements) |
 ## Linked List
 |  |
 | ------- |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0004-median-of-two-sorted-arrays) |
+| [0347-top-k-frequent-elements](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0912-sort-an-array) |
 ## Two Pointers
 |  |
@@ -82,10 +85,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0912-sort-an-array) |
 ## Merge Sort
 |  |
@@ -94,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bucket Sort
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0912-sort-an-array) |
 ## Radix Sort
 |  |
@@ -102,5 +108,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0912-sort-an-array) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
