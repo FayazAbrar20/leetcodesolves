@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0011-container-with-most-water) |
 | [0049-group-anagrams](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0049-group-anagrams) |
+| [0238-product-of-array-except-self](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0912-sort-an-array) |
 ## Hash Table
@@ -114,4 +115,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0347-top-k-frequent-elements) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/FayazAbrar20/leetcodesolves/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
